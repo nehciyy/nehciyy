@@ -43,7 +43,7 @@ It's designed to run on a laptop, simulate NVIDIA GPU failures, and let you prac
   </tr>
   <tr>
     <td><b>Automation</b></td>
-    <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/automation-dark.svg"><img alt="Ansible, Bash, GitLab CI/CD" src="assets/automation-light.svg"></picture></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/automation-dark.svg"><img alt="Terraform, Ansible, Bash, GitLab CI/CD" src="assets/automation-light.svg"></picture></td>
   </tr>
   <tr>
     <td><b>Observability</b></td>
