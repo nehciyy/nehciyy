@@ -1,88 +1,70 @@
-# Welcome to My GitHub Profile! 👋
-
-## About Me
-
-* 🌟 First Class Honors in Bachelor of Science (Honours) in Computer Science (Machine Learning and Artificial Intelligence) from Goldsmiths, University of London.
-* 🤖 Experience across backend software engineering, infrastructure platforms, GPU-accelerated AI systems, and enterprise solution delivery.
-* 🌍 Based in Singapore.
-
-## Contact Me
-
-<p>
-  <a href="mailto:yichen3728@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
-  <a href="https://www.linkedin.com/in/chiangyichen">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-  <a href="https://github.com/nehciyy">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-  </a>
+<p><img alt="Chiang Yi Chen, AI Infrastructure Engineer: LLM serving, Kubernetes and GPU infrastructure" src="assets/banner.svg" width="100%"></p>
+ 
+<p align="center">
+  <a href="https://www.linkedin.com/in/chiangyichen"><img alt="LinkedIn" src="assets/linkedin.svg" width="40"></a>
+  &nbsp;
+  <a href="mailto:yichen3728@gmail.com"><img alt="Email" src="assets/email.svg" width="40"></a>
 </p>
-
-## Technical Stack
-
-### Programming Languages
-
-<p>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white">
-  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
-</p>
-
-### Infrastructure & Platforms
-
-<p>
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
-  <img src="https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white">
-  <img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white">
-  <img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white">
-  <img src="https://img.shields.io/badge/OpenShift-EE0000?style=for-the-badge&logo=redhatopenshift&logoColor=white">
-  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white">
-  <img src="https://img.shields.io/badge/RHEL-EE0000?style=for-the-badge&logo=redhat&logoColor=white">
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white">
-</p>
-
-### Cloud & Automation
-
-<p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white">
-  <img src="https://img.shields.io/badge/IaC-2563EB?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/CI%2FCD-181717?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white">
-</p>
-
-### AI & Machine Learning
-
-<p>
-  <img src="https://img.shields.io/badge/LLMs-6D28D9?style=for-the-badge">
-  <img src="https://img.shields.io/badge/vLLM-FF6F00?style=for-the-badge">
-  <img src="https://img.shields.io/badge/LiteLLM-2563EB?style=for-the-badge">
-  <img src="https://img.shields.io/badge/GPU%20Infrastructure-76B900?style=for-the-badge">
-  <img src="https://img.shields.io/badge/NLP-1572B6?style=for-the-badge">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white">
-  <img src="https://img.shields.io/badge/Prompt%20Engineering-FFD166?style=for-the-badge&logoColor=black">
-</p>
-
-### Databases
-
-<p>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white">
-</p>
-
-### Observability & Collaboration
-
-<p>
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white">
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white">
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white">
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white">
-</p>
-
+ 
+## Certification
+ 
+<table>
+  <tr>
+    <td><img alt="AWS" src="assets/aws.svg" width="64"></td>
+    <td><b>AWS Certified Solutions Architect – Associate</b><br>SAA-C03, October 2026</td>
+  </tr>
+</table>
+ 
+## About
+ 
+I'm an AI infrastructure engineer in Singapore with a background across software, infrastructure and AI. I work on Kubernetes platforms, GPU infrastructure and LLM serving, and the automation that deploys them.
+ 
+## Featured project
+ 
+### [breakmygpu](https://github.com/nehciyy/breakmygpu)
+ 
+**A Kubernetes GPU cluster you can break on purpose. No GPU needed.**
+ 
+It's designed to run on a laptop, simulate NVIDIA GPU failures, and let you practise what comes next: spot the fault, raise an alert, and take the node out of service.
+ 
+- **Working today:** Ansible playbooks for node setup and containerd
+- **Next:** the kubeadm cluster, simulated GPUs, then monitoring and an LLM gateway deployed with Terraform
+ 
+## Tech stack
+ 
+<table>
+  <tr>
+    <td><b>Platforms and cloud</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/platforms-dark.svg"><img alt="AWS, Kubernetes, OpenShift, Docker, Podman" src="assets/platforms-light.svg"></picture></td>
+  </tr>
+  <tr>
+    <td><b>AI infrastructure</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ai-dark.svg"><img alt="GPU infra, vLLM, LiteLLM" src="assets/ai-light.svg"></picture></td>
+  </tr>
+  <tr>
+    <td><b>Automation</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/automation-dark.svg"><img alt="Ansible, Bash, GitLab CI/CD" src="assets/automation-light.svg"></picture></td>
+  </tr>
+  <tr>
+    <td><b>Observability</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/observability-dark.svg"><img alt="Prometheus, Grafana" src="assets/observability-light.svg"></picture></td>
+  </tr>
+  <tr>
+    <td><b>Operating systems</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/systems-dark.svg"><img alt="RHEL, Ubuntu" src="assets/systems-light.svg"></picture></td>
+  </tr>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img alt="Go, Python, Java, JavaScript" src="assets/languages-light.svg"></picture></td>
+  </tr>
+  <tr>
+    <td><b>Data, messaging and identity</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/data-dark.svg"><img alt="PostgreSQL, MySQL, MongoDB, Kafka, Keycloak" src="assets/data-light.svg"></picture></td>
+  </tr>
+</table>
+ 
+## Education
+ 
+**BSc (Hons) Computer Science (Machine Learning and Artificial Intelligence)**, First Class Honours<br>
+Goldsmiths, University of London
+ 
